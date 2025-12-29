@@ -1,9 +1,7 @@
 # About Me
 ## My Interests
-### Planted Aquariums
+### Aquariums
 * I keep plants and fish in a glass box full of water
-* I like creating self-sustaining ecosystems
-* I like growing challenging plants and designing challenging aquatic landscapes
 
 ## Computer Experience
 Computers excite me because there is abundant free learning materials, and they remove many barriers by enabling individuals to develop skills and perform large amounts of work independently at little to no cost. 
